@@ -30,3 +30,4 @@ Follow the steps below to set up and run the project on run machine
 ## Authors
 
 - Alan Tsui - [GitHub](https://www.github.com/Kingal1337)
+- Saba Alam - [GitHub](https://www.github.com/sabaalam9730)
